@@ -16057,7 +16057,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libmnl",
+    name: "libmnl.mtk",
+    stem: "libmnl",
     owner: "realme",
     strip: {
         none: true,
@@ -22942,7 +22943,7 @@ cc_prebuilt_binary {
             ],
             shared_libs: [
                 "android.hardware.sensors@1.0-convert-shared",
-                "libmnl",
+                "libmnl.mtk",
                 "libcurl",
                 "libcutils",
                 "libnvram",
